@@ -1,7 +1,6 @@
 # HetMed-Experiments
 
-This is an independent experimental implementation inspired by the HetMed (Kim
-et al., 2023) and DMGI (Parker et al., 2020) papers. It is not affiliated with or endorsed by their authors and does
+This is an independent experimental implementation inspired by the HetMed and DMGI (Parker et al., 2020) papers. It is not affiliated with or endorsed by their authors and does
 not contain source code from their unlicensed reference implementations.
 
 The repository provides a project implementation based on Pytorch and PyTorch Geometric 
